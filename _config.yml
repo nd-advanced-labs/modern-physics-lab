@@ -1,0 +1,16 @@
+title: Modern Physics Laboratory
+description: Experiments, setups, and lab resources for the Modern Physics Laboratory at the University of Notre Dame.
+
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+
+color_scheme: nd
+search_enabled: false
+heading_anchors: false
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/

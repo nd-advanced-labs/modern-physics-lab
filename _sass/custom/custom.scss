@@ -1,0 +1,17 @@
+// Keep tall (portrait) photos from filling the whole screen.
+.main-content p > img {
+  display: block;
+  max-height: 28rem;
+  width: auto;
+}
+
+// Two photos of the same setup side by side.
+.photo-pair {
+  display: flex;
+  gap: 1rem;
+}
+
+.photo-pair img {
+  width: 50%;
+  min-width: 0;
+}
